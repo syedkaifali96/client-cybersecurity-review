@@ -17,6 +17,9 @@ Help produce practical, client-specific **defensive** cybersecurity analysis. Tr
 - For prompt examples, use [references/ai-prompt-templates.md](references/ai-prompt-templates.md). Prompts do not grant authorization or approve changes.
 - Before a planned client change, use [references/client-approval-change-log.md](references/client-approval-change-log.md). Record required approval before acting and actual results afterward.
 - For a suspected or confirmed incident, use [references/incident-response-checklist.md](references/incident-response-checklist.md) alongside the organization's response plan and current official provider guidance.
+- For Microsoft 365 or Google Workspace sign-in/email/storage questions, see [references/cloud-service-guides.md](references/cloud-service-guides.md). Treat it as orientation; verify current official docs, edition, permissions, and scope before relying on product-specific details.
+- Use [examples/tabletop-suspicious-cloud-signin.md](examples/tabletop-suspicious-cloud-signin.md) for a discussion-only incident practice exercise. Never run its scenario against live systems.
+- Use [references/client-handover-checklist.md](references/client-handover-checklist.md) to close out work, and [references/plain-language-glossary.md](references/plain-language-glossary.md) when explaining technical terms.
 - Use [examples/sample-case-and-review-check.md](examples/sample-case-and-review-check.md) as a behavior check when reviewing or improving this skill.
 
 ## Scope and protect information
