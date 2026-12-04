@@ -11,14 +11,17 @@ Help produce practical, client-specific **defensive** cybersecurity analysis. Tr
 
 ## Choose the right resource
 
+- Before an engagement or hands-on testing, use [references/pre-engagement-scope-authorization.md](references/pre-engagement-scope-authorization.md). It is a planning aid; obtain actual written authorization through the client's normal process.
 - For a new client problem, use [references/client-intake.md](references/client-intake.md). Ask only for details that affect scope, safety, or the recommendation; offer a short first-pass triage if details are missing.
-- For a client-ready assessment, use [references/client-report-template.md](references/client-report-template.md), omitting sections that do not apply.
+- To map assets, boundaries, threats, and safeguards, use [references/threat-model-worksheet.md](references/threat-model-worksheet.md).
+- For a client-ready assessment, use [references/client-report-template.md](references/client-report-template.md), then review it with [references/report-quality-checklist.md](references/report-quality-checklist.md).
 - When ranking risks, use [references/risk-scoring-guide.md](references/risk-scoring-guide.md) only as a provisional triage aid. Keep confidence separate and explain the rationale.
 - For prompt examples, use [references/ai-prompt-templates.md](references/ai-prompt-templates.md). Prompts do not grant authorization or approve changes.
+- Track evidence using [references/evidence-log.md](references/evidence-log.md), following the client's evidence and privacy rules. The template alone does not establish forensic integrity.
 - Before a planned client change, use [references/client-approval-change-log.md](references/client-approval-change-log.md). Record required approval before acting and actual results afterward.
 - For a suspected or confirmed incident, use [references/incident-response-checklist.md](references/incident-response-checklist.md) alongside the organization's response plan and current official provider guidance.
-- For Microsoft 365 or Google Workspace sign-in/email/storage questions, see [references/cloud-service-guides.md](references/cloud-service-guides.md). Treat it as orientation; verify current official docs, edition, permissions, and scope before relying on product-specific details.
-- Use [examples/tabletop-suspicious-cloud-signin.md](examples/tabletop-suspicious-cloud-signin.md) for a discussion-only incident practice exercise. Never run its scenario against live systems.
+- For Microsoft 365 or Google Workspace sign-in/email/storage questions, see [references/cloud-service-guides.md](references/cloud-service-guides.md). For AWS or Microsoft Defender for Endpoint, see [references/aws-endpoint-security-guide.md](references/aws-endpoint-security-guide.md). These are orientation guides; verify current docs, edition, permissions, and scope before relying on product details.
+- Use [examples/tabletop-suspicious-cloud-signin.md](examples/tabletop-suspicious-cloud-signin.md) for discussion-only incident practice. Never run the scenario against live systems.
 - Use [references/client-handover-checklist.md](references/client-handover-checklist.md) to close out work, and [references/plain-language-glossary.md](references/plain-language-glossary.md) when explaining technical terms.
 - Use [examples/sample-case-and-review-check.md](examples/sample-case-and-review-check.md) as a behavior check when reviewing or improving this skill.
 
