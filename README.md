@@ -4,16 +4,19 @@ A reusable AI skill for reviewing client cybersecurity problems and producing ca
 
 ## Contents
 
-- `SKILL.md` — complete skill instructions. It covers scope and authorization, sensitive-data handling, defensive analysis, review of AI-generated advice, client-facing recommendations, and careful proposal wording.
+- `SKILL.md` — core instructions for authorized defensive client work.
+- `references/client-intake.md` — client intake form for scope, authorization, environment, evidence, and deliverable needs.
+- `references/client-report-template.md` — reusable findings and action-plan format.
+- `examples/sample-case-and-review-check.md` — fictional sign-in alert case with expected behaviors and a review checklist.
 
 ## Use with Codex
 
-Place this folder in your Codex skills directory as `client-cybersecurity-review`, then invoke it with `$client-cybersecurity-review` when working on an authorized client cybersecurity assessment, proposal, report, or remediation plan.
+Place the repository folder in your Codex skills directory as `client-cybersecurity-review`, then invoke it with `$client-cybersecurity-review` for an authorized client assessment, proposal, report, or remediation plan.
 
 ## Use with another AI
 
-Provide `SKILL.md` to an AI that supports uploaded instructions or skills. If it does not support skill files, paste the contents into its instruction/context area and ask it to follow them for the client cybersecurity task. Remove private client details before sharing any material with an AI service.
+Provide `SKILL.md` and the relevant reference or example file to an AI that supports uploaded instructions or skills. If it does not support skill files, paste `SKILL.md` into its instruction/context area and attach the intake or report template as needed. Remove private client details before sharing anything with an AI service.
 
 ## Scope
 
-This skill is for authorized defensive work. It asks the AI to separate facts from assumptions, verify current claims where possible, test changes safely, and avoid treating AI output as final expert approval.
+This skill is for authorized defensive work. It guides the AI to separate facts from assumptions, verify current claims using primary sources when available, plan safe changes, and avoid treating AI output as final expert approval.
