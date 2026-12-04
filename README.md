@@ -21,7 +21,7 @@ It supports professional review; it does not replace client authorization, secur
 
 This is a **skill folder**, not a standalone tool. Install the folder in the AI assistant’s supported skill location, upload it where custom skills are supported, or provide `SKILL.md` and the relevant reference files with your request.
 
-The clone commands below use `OWNER/REPOSITORY` as a placeholder. Replace it with the HTTPS clone URL shown for the copy you are authorized to use.
+The commands below clone this repository over HTTPS. For a private copy, make sure you have GitHub access before cloning.
 
 ### Codex
 
@@ -29,7 +29,7 @@ For one project, install it under the project’s `.agents/skills/` directory:
 
 ```powershell
 New-Item -ItemType Directory -Force .agents/skills | Out-Null
-git clone https://github.com/OWNER/REPOSITORY.git .agents/skills/client-cybersecurity-review
+git clone https://github.com/syedkaifali96/client-cybersecurity-review.git .agents/skills/client-cybersecurity-review
 ```
 
 Start a new Codex session in that project and invoke the skill:
@@ -46,7 +46,7 @@ For user-wide use, place the skill folder in `~/.codex/skills/client-cybersecuri
 
 ```bash
 mkdir -p .claude/skills
-git clone https://github.com/OWNER/REPOSITORY.git .claude/skills/client-cybersecurity-review
+git clone https://github.com/syedkaifali96/client-cybersecurity-review.git .claude/skills/client-cybersecurity-review
 ```
 
 Start Claude Code in the project and invoke:
@@ -110,3 +110,4 @@ product-specific claims, or mark them unverified. Do not request secrets.
 ## License
 
 Original materials in this repository are licensed under the [MIT License](LICENSE). Third-party names and linked documentation remain subject to their respective terms.
+
