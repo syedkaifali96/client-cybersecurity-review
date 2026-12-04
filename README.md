@@ -6,14 +6,18 @@ A reusable AI skill for reviewing client cybersecurity problems and producing ca
 
 - `SKILL.md` — core instructions for authorized defensive client work.
 - `references/pre-engagement-scope-authorization.md` — systems, methods, limits, contacts, and client approval before work.
+- `references/ai-client-data-handling.md` — safeguards before, during, and after using an AI service with client work.
 - `references/client-intake.md` — intake form for scope, environment, evidence, and deliverables.
 - `references/threat-model-worksheet.md` — assets, boundaries, data flows, threats, and safeguards.
+- `references/routine-security-review-checklist.md` — periodic or change-triggered defensive review topics.
 - `references/evidence-log.md` — evidence references and handling notes; follow client policy.
 - `references/client-report-template.md` — reusable findings and action-plan format.
 - `references/report-quality-checklist.md` — review of evidence, safety, readability, and release details.
 - `references/risk-scoring-guide.md` — likelihood, impact, score bands, and separate confidence rating.
+- `references/vulnerability-tracking-workflow.md` — evidence-based vulnerability triage, remediation, and verification tracking.
 - `references/ai-prompt-templates.md` — prompts for intake, advice review, and remediation planning.
 - `references/client-approval-change-log.md` — pre-change approval record and post-change log.
+- `references/client-status-update-templates.md` — neutral progress and incident update formats.
 - `references/incident-response-checklist.md` — coordination, evidence, proportionate containment, and recovery checklist.
 - `references/cloud-service-guides.md` — cautious sign-in/email/storage investigation orientation for Microsoft 365 and Google Workspace.
 - `references/aws-endpoint-security-guide.md` — cautious AWS and Microsoft Defender for Endpoint investigation orientation with official docs.
@@ -33,3 +37,4 @@ Provide `SKILL.md` and the relevant reference or example file to an AI that supp
 ## Scope
 
 This skill is for authorized defensive work. It guides the AI to separate facts from assumptions, verify current claims using primary sources when available, plan safe changes, and avoid treating AI output as final expert approval.
+

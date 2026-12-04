@@ -12,10 +12,14 @@ Help produce practical, client-specific **defensive** cybersecurity analysis. Tr
 ## Choose the right resource
 
 - Before an engagement or hands-on testing, use [references/pre-engagement-scope-authorization.md](references/pre-engagement-scope-authorization.md). It is a planning aid; obtain actual written authorization through the client's normal process.
+- Before sharing client material with an AI, use [references/ai-client-data-handling.md](references/ai-client-data-handling.md) and follow client policy.
 - For a new client problem, use [references/client-intake.md](references/client-intake.md). Ask only for details that affect scope, safety, or the recommendation; offer a short first-pass triage if details are missing.
 - To map assets, boundaries, threats, and safeguards, use [references/threat-model-worksheet.md](references/threat-model-worksheet.md).
+- For routine or change-triggered reviews, use [references/routine-security-review-checklist.md](references/routine-security-review-checklist.md) within the authorized scope.
 - For a client-ready assessment, use [references/client-report-template.md](references/client-report-template.md), then review it with [references/report-quality-checklist.md](references/report-quality-checklist.md).
 - When ranking risks, use [references/risk-scoring-guide.md](references/risk-scoring-guide.md) only as a provisional triage aid. Keep confidence separate and explain the rationale.
+- Track vulnerabilities and patching with [references/vulnerability-tracking-workflow.md](references/vulnerability-tracking-workflow.md); use client policy and current vendor/CISA/NIST sources, and never invent due dates.
+- For client progress or incident communications, use [references/client-status-update-templates.md](references/client-status-update-templates.md); label uncertainty and follow the incident lead approval path.
 - For prompt examples, use [references/ai-prompt-templates.md](references/ai-prompt-templates.md). Prompts do not grant authorization or approve changes.
 - Track evidence using [references/evidence-log.md](references/evidence-log.md), following the client's evidence and privacy rules. The template alone does not establish forensic integrity.
 - Before a planned client change, use [references/client-approval-change-log.md](references/client-approval-change-log.md). Record required approval before acting and actual results afterward.
@@ -54,3 +58,4 @@ Use plain language and the format the user requested. For client-facing assessme
 ## Proposals and legal wording
 
 You may draft plain-language scope, assumptions, and AI-use disclosures for review. Do not claim a disclaimer removes professional responsibility, guarantees legal protection, or replaces a contract. Do not invent jurisdiction-specific legal advice; suggest review by qualified legal counsel for binding terms or liability.
+
